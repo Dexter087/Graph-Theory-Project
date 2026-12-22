@@ -21,6 +21,12 @@ This project investigates molecular-property prediction reliability on unfamilia
 | 12–14 | [Notebook](Experiments_12_14_Graph_Analysis.ipynb), [script](experiments_12_14.py) | Topology descriptors, spectral communities, and flow-constrained candidate selection |
 | 15 | [Notebook](Experiment_15_Topology_Enhanced_DMPNN.ipynb), [script](experiment_15.py) | Controlled comparison of baseline and topology-enhanced D-MPNN |
 
+## Why some experiments have both Python scripts and notebooks
+
+Experiments 1–2 and 6–11 are implemented directly in Jupyter notebooks, so a separate Python file would simply duplicate the implementation.
+
+Experiments 3–5, 12–14 and 15 retain both formats intentionally. The standalone Python scripts provide reusable, command-line implementations of the structural analysis, graph algorithms and training/evaluation pipeline. The companion notebooks provide the interactive workflow for setting up inputs, running the code, and inspecting outputs in Jupyter or Google Colab. The notebooks and scripts are complementary, not separate experiments.
+
 ## Reproduction
 
 Use Python/Jupyter or Google Colab, with a CUDA-capable GPU for Chemprop training. Most notebooks have installation cells and describe exactly which preceding artifacts to upload. The notebooks' generated outputs were cleared for source control; retain the archived results and exact experiment inputs separately as supplementary materials.
