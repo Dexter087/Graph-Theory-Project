@@ -39,3 +39,6 @@ Thumbs.db
 # Curated aggregate tables and plots (not raw/generated result directories)
 !selected_results/*.csv
 !selected_results/*.png
+
+# Final report
+!Graph_Theory_Project_Report.pdf
