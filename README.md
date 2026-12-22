@@ -51,7 +51,11 @@ Experiment 15:
     python experiment_15.py --input-root inputs --output-root smoke_results --quick --accelerator gpu
     python experiment_15.py --input-root inputs --output-root results --accelerator gpu
 
-The full training run uses Chemprop 2.3.1 and seeds 42, 43 and 44. Earlier model outputs, dataset copies, graphs, checkpoints, archives and reports are deliberately not versioned here. Some stages need supplementary input files; cloning this repository alone does not provide those data.
+The full training run uses Chemprop 2.3.1 and seeds 42, 43 and 44. Raw predictions, dataset copies, checkpoints, archives, and reports are deliberately not versioned here; only the selected aggregate results are included. Some stages need supplementary input files; cloning this repository alone does not provide those data.
+
+## Selected results
+
+The [selected_results](selected_results/) directory provides a compact set of original aggregate metrics and plots for all experiment stages, including the final topology-enhanced D-MPNN comparison. Complete archived outputs, raw predictions, and reproduction inputs are supplied separately in the course submission.
 
 ## References
 

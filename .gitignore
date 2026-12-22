@@ -35,3 +35,7 @@ venv/
 .env.*
 .DS_Store
 Thumbs.db
+
+# Curated aggregate tables and plots (not raw/generated result directories)
+!selected_results/*.csv
+!selected_results/*.png
