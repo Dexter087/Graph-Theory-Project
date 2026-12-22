@@ -1,0 +1,9 @@
+split,method,aurc,relative_aurc
+Random split,Ensemble disagreement,0.008592810132587538,0.909819023163988
+Random split,Structural novelty,0.00853530038504094,0.9037298088641373
+Random split,Oracle (unattainable),0.0036016551092758232,0.3813483927531124
+Random split,Random selection (expected),0.009444526783695034,1.0
+Scaffold-disjoint split,Ensemble disagreement,0.010384697041320163,0.959895797992545
+Scaffold-disjoint split,Structural novelty,0.009158031360755972,0.8465105709002056
+Scaffold-disjoint split,Oracle (unattainable),0.003851016424007235,0.3559636327084312
+Scaffold-disjoint split,Random selection (expected),0.010818567039295254,1.0

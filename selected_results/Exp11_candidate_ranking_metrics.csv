@@ -1,0 +1,121 @@
+model,threshold_name,threshold,method,k,pool_hits,hits,hit_rate_pct,recall_pct
+Random control,Training cutoff,0.1905,DOM,50,3055,49.0,98.0,1.6039279869067102
+Random control,Training cutoff,0.1905,DOM,100,3055,99.0,99.0,3.2405891980360066
+Random control,Training cutoff,0.1905,DOM,500,3055,493.0,98.6,16.137479541734862
+Random control,Training cutoff,0.1905,DOM,1000,3055,967.0,96.7,31.65302782324059
+Random control,Training cutoff,0.1905,PIO (raw sigma),50,3055,50.0,100.0,1.6366612111292962
+Random control,Training cutoff,0.1905,PIO (raw sigma),100,3055,100.0,100.0,3.2733224222585924
+Random control,Training cutoff,0.1905,PIO (raw sigma),500,3055,495.0,99.0,16.202945990180034
+Random control,Training cutoff,0.1905,PIO (raw sigma),1000,3055,983.0,98.3,32.176759410801964
+Random control,Training cutoff,0.1905,PIO (scaled sigma),50,3055,50.0,100.0,1.6366612111292962
+Random control,Training cutoff,0.1905,PIO (scaled sigma),100,3055,100.0,100.0,3.2733224222585924
+Random control,Training cutoff,0.1905,PIO (scaled sigma),500,3055,497.0,99.4,16.268412438625205
+Random control,Training cutoff,0.1905,PIO (scaled sigma),1000,3055,988.0,98.8,32.340425531914896
+Random control,Training cutoff,0.1905,Oracle,50,3055,50.0,100.0,1.6366612111292962
+Random control,Training cutoff,0.1905,Oracle,100,3055,100.0,100.0,3.2733224222585924
+Random control,Training cutoff,0.1905,Oracle,500,3055,500.0,100.0,16.366612111292962
+Random control,Training cutoff,0.1905,Oracle,1000,3055,1000.0,100.0,32.733224222585925
+Random control,Training cutoff,0.1905,Random (expected),50,3055,15.276527652765276,30.553055305530552,0.5000500050005
+Random control,Training cutoff,0.1905,Random (expected),100,3055,30.553055305530552,30.553055305530552,1.000100010001
+Random control,Training cutoff,0.1905,Random (expected),500,3055,152.76527652765276,30.553055305530552,5.000500050005001
+Random control,Training cutoff,0.1905,Random (expected),1000,3055,305.5305530553055,30.553055305530552,10.001000100010002
+Random control,Training 90th percentile,0.22833000000000012,DOM,50,982,43.0,86.0,4.378818737270875
+Random control,Training 90th percentile,0.22833000000000012,DOM,100,982,89.0,89.0,9.063136456211813
+Random control,Training 90th percentile,0.22833000000000012,DOM,500,982,444.0,88.8,45.21384928716904
+Random control,Training 90th percentile,0.22833000000000012,DOM,1000,982,764.0,76.4,77.80040733197556
+Random control,Training 90th percentile,0.22833000000000012,PIO (raw sigma),50,982,47.0,94.0,4.786150712830957
+Random control,Training 90th percentile,0.22833000000000012,PIO (raw sigma),100,982,95.0,95.0,9.674134419551935
+Random control,Training 90th percentile,0.22833000000000012,PIO (raw sigma),500,982,448.0,89.6,45.621181262729124
+Random control,Training 90th percentile,0.22833000000000012,PIO (raw sigma),1000,982,730.0,73.0,74.33808553971487
+Random control,Training 90th percentile,0.22833000000000012,PIO (scaled sigma),50,982,46.0,92.0,4.684317718940937
+Random control,Training 90th percentile,0.22833000000000012,PIO (scaled sigma),100,982,91.0,91.0,9.266802443991853
+Random control,Training 90th percentile,0.22833000000000012,PIO (scaled sigma),500,982,449.0,89.8,45.723014256619145
+Random control,Training 90th percentile,0.22833000000000012,PIO (scaled sigma),1000,982,746.0,74.6,75.96741344195519
+Random control,Training 90th percentile,0.22833000000000012,Oracle,50,982,50.0,100.0,5.091649694501018
+Random control,Training 90th percentile,0.22833000000000012,Oracle,100,982,100.0,100.0,10.183299389002036
+Random control,Training 90th percentile,0.22833000000000012,Oracle,500,982,500.0,100.0,50.91649694501018
+Random control,Training 90th percentile,0.22833000000000012,Oracle,1000,982,982.0,98.2,100.0
+Random control,Training 90th percentile,0.22833000000000012,Random (expected),50,982,4.910491049104911,9.820982098209821,0.5000500050005
+Random control,Training 90th percentile,0.22833000000000012,Random (expected),100,982,9.820982098209821,9.820982098209821,1.000100010001
+Random control,Training 90th percentile,0.22833000000000012,Random (expected),500,982,49.104910491049104,9.820982098209821,5.000500050005001
+Random control,Training 90th percentile,0.22833000000000012,Random (expected),1000,982,98.20982098209821,9.820982098209821,10.001000100010002
+Random control,Training 95th percentile,0.2526,DOM,50,472,38.0,76.0,8.05084745762712
+Random control,Training 95th percentile,0.2526,DOM,100,472,78.0,78.0,16.52542372881356
+Random control,Training 95th percentile,0.2526,DOM,500,472,341.0,68.2,72.2457627118644
+Random control,Training 95th percentile,0.2526,DOM,1000,472,458.0,45.8,97.03389830508475
+Random control,Training 95th percentile,0.2526,PIO (raw sigma),50,472,44.0,88.0,9.322033898305085
+Random control,Training 95th percentile,0.2526,PIO (raw sigma),100,472,81.0,81.0,17.161016949152543
+Random control,Training 95th percentile,0.2526,PIO (raw sigma),500,472,299.0,59.8,63.347457627118644
+Random control,Training 95th percentile,0.2526,PIO (raw sigma),1000,472,381.0,38.1,80.72033898305085
+Random control,Training 95th percentile,0.2526,PIO (scaled sigma),50,472,42.0,84.0,8.898305084745763
+Random control,Training 95th percentile,0.2526,PIO (scaled sigma),100,472,82.0,82.0,17.372881355932204
+Random control,Training 95th percentile,0.2526,PIO (scaled sigma),500,472,313.0,62.6,66.3135593220339
+Random control,Training 95th percentile,0.2526,PIO (scaled sigma),1000,472,412.0,41.2,87.28813559322033
+Random control,Training 95th percentile,0.2526,Oracle,50,472,50.0,100.0,10.59322033898305
+Random control,Training 95th percentile,0.2526,Oracle,100,472,100.0,100.0,21.1864406779661
+Random control,Training 95th percentile,0.2526,Oracle,500,472,472.0,94.4,100.0
+Random control,Training 95th percentile,0.2526,Oracle,1000,472,472.0,47.2,100.0
+Random control,Training 95th percentile,0.2526,Random (expected),50,472,2.36023602360236,4.72047204720472,0.5000500050005
+Random control,Training 95th percentile,0.2526,Random (expected),100,472,4.72047204720472,4.72047204720472,1.000100010001
+Random control,Training 95th percentile,0.2526,Random (expected),500,472,23.602360236023603,4.72047204720472,5.000500050005001
+Random control,Training 95th percentile,0.2526,Random (expected),1000,472,47.20472047204721,4.72047204720472,10.001000100010002
+Target-restricted,Training cutoff,0.1905,DOM,50,3055,49.0,98.0,1.6039279869067102
+Target-restricted,Training cutoff,0.1905,DOM,100,3055,99.0,99.0,3.2405891980360066
+Target-restricted,Training cutoff,0.1905,DOM,500,3055,490.0,98.0,16.0392798690671
+Target-restricted,Training cutoff,0.1905,DOM,1000,3055,963.0,96.3,31.522094926350245
+Target-restricted,Training cutoff,0.1905,PIO (raw sigma),50,3055,50.0,100.0,1.6366612111292962
+Target-restricted,Training cutoff,0.1905,PIO (raw sigma),100,3055,100.0,100.0,3.2733224222585924
+Target-restricted,Training cutoff,0.1905,PIO (raw sigma),500,3055,473.0,94.6,15.482815057283142
+Target-restricted,Training cutoff,0.1905,PIO (raw sigma),1000,3055,898.0,89.8,29.394435351882162
+Target-restricted,Training cutoff,0.1905,PIO (scaled sigma),50,3055,50.0,100.0,1.6366612111292962
+Target-restricted,Training cutoff,0.1905,PIO (scaled sigma),100,3055,100.0,100.0,3.2733224222585924
+Target-restricted,Training cutoff,0.1905,PIO (scaled sigma),500,3055,473.0,94.6,15.482815057283142
+Target-restricted,Training cutoff,0.1905,PIO (scaled sigma),1000,3055,915.0,91.5,29.95090016366612
+Target-restricted,Training cutoff,0.1905,Oracle,50,3055,50.0,100.0,1.6366612111292962
+Target-restricted,Training cutoff,0.1905,Oracle,100,3055,100.0,100.0,3.2733224222585924
+Target-restricted,Training cutoff,0.1905,Oracle,500,3055,500.0,100.0,16.366612111292962
+Target-restricted,Training cutoff,0.1905,Oracle,1000,3055,1000.0,100.0,32.733224222585925
+Target-restricted,Training cutoff,0.1905,Random (expected),50,3055,15.276527652765276,30.553055305530552,0.5000500050005
+Target-restricted,Training cutoff,0.1905,Random (expected),100,3055,30.553055305530552,30.553055305530552,1.000100010001
+Target-restricted,Training cutoff,0.1905,Random (expected),500,3055,152.76527652765276,30.553055305530552,5.000500050005001
+Target-restricted,Training cutoff,0.1905,Random (expected),1000,3055,305.5305530553055,30.553055305530552,10.001000100010002
+Target-restricted,Training 90th percentile,0.22833000000000012,DOM,50,982,42.0,84.0,4.276985743380855
+Target-restricted,Training 90th percentile,0.22833000000000012,DOM,100,982,90.0,90.0,9.164969450101832
+Target-restricted,Training 90th percentile,0.22833000000000012,DOM,500,982,395.0,79.0,40.224032586558046
+Target-restricted,Training 90th percentile,0.22833000000000012,DOM,1000,982,618.0,61.8,62.93279022403259
+Target-restricted,Training 90th percentile,0.22833000000000012,PIO (raw sigma),50,982,32.0,64.0,3.258655804480652
+Target-restricted,Training 90th percentile,0.22833000000000012,PIO (raw sigma),100,982,60.0,60.0,6.109979633401222
+Target-restricted,Training 90th percentile,0.22833000000000012,PIO (raw sigma),500,982,241.0,48.2,24.54175152749491
+Target-restricted,Training 90th percentile,0.22833000000000012,PIO (raw sigma),1000,982,399.0,39.9,40.63136456211813
+Target-restricted,Training 90th percentile,0.22833000000000012,PIO (scaled sigma),50,982,32.0,64.0,3.258655804480652
+Target-restricted,Training 90th percentile,0.22833000000000012,PIO (scaled sigma),100,982,60.0,60.0,6.109979633401222
+Target-restricted,Training 90th percentile,0.22833000000000012,PIO (scaled sigma),500,982,241.0,48.2,24.54175152749491
+Target-restricted,Training 90th percentile,0.22833000000000012,PIO (scaled sigma),1000,982,399.0,39.9,40.63136456211813
+Target-restricted,Training 90th percentile,0.22833000000000012,Oracle,50,982,50.0,100.0,5.091649694501018
+Target-restricted,Training 90th percentile,0.22833000000000012,Oracle,100,982,100.0,100.0,10.183299389002036
+Target-restricted,Training 90th percentile,0.22833000000000012,Oracle,500,982,500.0,100.0,50.91649694501018
+Target-restricted,Training 90th percentile,0.22833000000000012,Oracle,1000,982,982.0,98.2,100.0
+Target-restricted,Training 90th percentile,0.22833000000000012,Random (expected),50,982,4.910491049104911,9.820982098209821,0.5000500050005
+Target-restricted,Training 90th percentile,0.22833000000000012,Random (expected),100,982,9.820982098209821,9.820982098209821,1.000100010001
+Target-restricted,Training 90th percentile,0.22833000000000012,Random (expected),500,982,49.104910491049104,9.820982098209821,5.000500050005001
+Target-restricted,Training 90th percentile,0.22833000000000012,Random (expected),1000,982,98.20982098209821,9.820982098209821,10.001000100010002
+Target-restricted,Training 95th percentile,0.2526,DOM,50,472,36.0,72.0,7.627118644067797
+Target-restricted,Training 95th percentile,0.2526,DOM,100,472,74.0,74.0,15.677966101694915
+Target-restricted,Training 95th percentile,0.2526,DOM,500,472,276.0,55.2,58.47457627118644
+Target-restricted,Training 95th percentile,0.2526,DOM,1000,472,373.0,37.3,79.02542372881356
+Target-restricted,Training 95th percentile,0.2526,PIO (raw sigma),50,472,15.0,30.0,3.1779661016949152
+Target-restricted,Training 95th percentile,0.2526,PIO (raw sigma),100,472,30.0,30.0,6.3559322033898304
+Target-restricted,Training 95th percentile,0.2526,PIO (raw sigma),500,472,145.0,29.0,30.720338983050848
+Target-restricted,Training 95th percentile,0.2526,PIO (raw sigma),1000,472,239.0,23.9,50.63559322033898
+Target-restricted,Training 95th percentile,0.2526,PIO (scaled sigma),50,472,15.0,30.0,3.1779661016949152
+Target-restricted,Training 95th percentile,0.2526,PIO (scaled sigma),100,472,30.0,30.0,6.3559322033898304
+Target-restricted,Training 95th percentile,0.2526,PIO (scaled sigma),500,472,145.0,29.0,30.720338983050848
+Target-restricted,Training 95th percentile,0.2526,PIO (scaled sigma),1000,472,239.0,23.9,50.63559322033898
+Target-restricted,Training 95th percentile,0.2526,Oracle,50,472,50.0,100.0,10.59322033898305
+Target-restricted,Training 95th percentile,0.2526,Oracle,100,472,100.0,100.0,21.1864406779661
+Target-restricted,Training 95th percentile,0.2526,Oracle,500,472,472.0,94.4,100.0
+Target-restricted,Training 95th percentile,0.2526,Oracle,1000,472,472.0,47.2,100.0
+Target-restricted,Training 95th percentile,0.2526,Random (expected),50,472,2.36023602360236,4.72047204720472,0.5000500050005
+Target-restricted,Training 95th percentile,0.2526,Random (expected),100,472,4.72047204720472,4.72047204720472,1.000100010001
+Target-restricted,Training 95th percentile,0.2526,Random (expected),500,472,23.602360236023603,4.72047204720472,5.000500050005001
+Target-restricted,Training 95th percentile,0.2526,Random (expected),1000,472,47.20472047204721,4.72047204720472,10.001000100010002

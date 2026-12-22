@@ -1,0 +1,71 @@
+model,threshold_name,method,scaffold_cap,cluster_cap,repeats,n,hit_rate,hit_rate_sd,mean_target,unique_scaffolds,unique_clusters,diversity,rank_sum
+Random control,Training 90th percentile,DOM,0,0,1,100,0.89,,0.298269,68.0,8.0,0.8712732517338724,5050.0
+Random control,Training 90th percentile,Flow DOM,2,20,1,100,0.88,,0.29196799999999995,87.0,9.0,0.8729634508417079,7260.0
+Random control,Training 90th percentile,Flow PIO (scaled sigma),2,20,1,100,0.91,,0.29455499999999996,92.0,10.0,0.8691346026633353,6845.0
+Random control,Training 90th percentile,Greedy DOM,2,20,1,100,0.88,,0.292778,87.0,9.0,0.8733298077629915,7324.0
+Random control,Training 90th percentile,Greedy PIO (scaled sigma),2,20,1,100,0.9,,0.29359399999999997,93.0,10.0,0.8697899482670708,6918.0
+Random control,Training 90th percentile,PIO (raw sigma),0,0,1,100,0.95,,0.297027,77.0,9.0,0.870756823246652,5050.0
+Random control,Training 90th percentile,PIO (scaled sigma),0,0,1,100,0.91,,0.30302300000000004,71.0,9.0,0.8669103282008002,5050.0
+Random control,Training 90th percentile,Quota random,2,20,30,100,0.10166666666666666,0.02640315202360523,0.1732331666666667,98.56666666666666,9.7,0.8791768625516735,
+Random control,Training 90th percentile,Random,0,0,30,100,0.09833333333333334,0.025063138660994355,0.17355943333333332,97.93333333333334,9.533333333333333,0.8776153247509383,
+Random control,Training 95th percentile,DOM,0,0,1,100,0.78,,0.298269,68.0,8.0,0.8712732517338724,5050.0
+Random control,Training 95th percentile,Flow DOM,1,15,1,100,0.72,,0.28629499999999997,100.0,10.0,0.8763066247136406,9011.0
+Random control,Training 95th percentile,Flow DOM,2,20,1,100,0.76,,0.29196799999999995,87.0,9.0,0.8729634508417079,7260.0
+Random control,Training 95th percentile,Flow DOM,5,30,1,100,0.76,,0.294735,82.0,8.0,0.8741994441435014,6107.0
+Random control,Training 95th percentile,Flow PIO (scaled sigma),1,15,1,100,0.75,,0.28775,100.0,10.0,0.874536015909372,8780.0
+Random control,Training 95th percentile,Flow PIO (scaled sigma),2,20,1,100,0.77,,0.29113,89.0,9.0,0.8725109737336072,7173.0
+Random control,Training 95th percentile,Flow PIO (scaled sigma),5,30,1,100,0.77,,0.29431599999999997,84.0,9.0,0.8685920356573968,6055.0
+Random control,Training 95th percentile,Greedy DOM,1,15,1,100,0.73,,0.28738099999999994,100.0,10.0,0.8742053303213434,9229.0
+Random control,Training 95th percentile,Greedy DOM,2,20,1,100,0.76,,0.292778,87.0,9.0,0.8733298077629915,7324.0
+Random control,Training 95th percentile,Greedy DOM,5,30,1,100,0.76,,0.29429,82.0,8.0,0.8746527854809344,6144.0
+Random control,Training 95th percentile,Greedy PIO (scaled sigma),1,15,1,100,0.74,,0.288141,100.0,10.0,0.8736336942517531,8974.0
+Random control,Training 95th percentile,Greedy PIO (scaled sigma),2,20,1,100,0.77,,0.291388,89.0,9.0,0.8729357546473681,7180.0
+Random control,Training 95th percentile,Greedy PIO (scaled sigma),5,30,1,100,0.77,,0.294941,84.0,9.0,0.8677821646092927,6080.0
+Random control,Training 95th percentile,PIO (raw sigma),0,0,1,100,0.81,,0.301679,68.0,9.0,0.8694177107029853,5050.0
+Random control,Training 95th percentile,PIO (scaled sigma),0,0,1,100,0.82,,0.303226,70.0,8.0,0.8688662198065732,5050.0
+Random control,Training 95th percentile,Quota random,2,20,30,100,0.049666666666666665,0.01670914127951675,0.1732331666666667,98.56666666666666,9.7,0.8791768625516735,
+Random control,Training 95th percentile,Random,0,0,30,100,0.049,0.01953776184548871,0.17355943333333332,97.93333333333334,9.533333333333333,0.8776153247509383,
+Random control,Training cutoff,DOM,0,0,1,100,0.99,,0.298269,68.0,8.0,0.8712732517338724,5050.0
+Random control,Training cutoff,Flow DOM,2,20,1,100,0.99,,0.29196799999999995,87.0,9.0,0.8729634508417079,7260.0
+Random control,Training cutoff,Flow PIO (scaled sigma),2,20,1,100,1.0,,0.295257,93.0,9.0,0.8686339805624239,6406.0
+Random control,Training cutoff,Greedy DOM,2,20,1,100,0.99,,0.292778,87.0,9.0,0.8733298077629915,7324.0
+Random control,Training cutoff,Greedy PIO (scaled sigma),2,20,1,100,1.0,,0.293687,94.0,9.0,0.8692360698764598,6444.0
+Random control,Training cutoff,PIO (raw sigma),0,0,1,100,1.0,,0.264792,82.0,9.0,0.8598040414373,5050.0
+Random control,Training cutoff,PIO (scaled sigma),0,0,1,100,1.0,,0.30009,74.0,9.0,0.8673064389388548,5050.0
+Random control,Training cutoff,Quota random,2,20,30,100,0.3173333333333333,0.03172438780511287,0.1732331666666667,98.56666666666666,9.7,0.8791768625516735,
+Random control,Training cutoff,Random,0,0,30,100,0.30700000000000005,0.03788822035117658,0.17355943333333332,97.93333333333334,9.533333333333333,0.8776153247509383,
+Target-restricted,Training 90th percentile,DOM,0,0,1,100,0.9,,0.289175,72.0,7.0,0.8757272341924478,5050.0
+Target-restricted,Training 90th percentile,Flow DOM,2,20,1,100,0.87,,0.278758,92.0,9.0,0.8769419158276687,7524.0
+Target-restricted,Training 90th percentile,Flow PIO (scaled sigma),2,20,1,100,0.56,,0.23800500000000002,93.0,10.0,0.894601685331146,5740.0
+Target-restricted,Training 90th percentile,Greedy DOM,2,20,1,100,0.86,,0.278225,92.0,9.0,0.8785204735725096,7616.0
+Target-restricted,Training 90th percentile,Greedy PIO (scaled sigma),2,20,1,100,0.56,,0.23800500000000002,93.0,10.0,0.894601685331146,5740.0
+Target-restricted,Training 90th percentile,PIO (raw sigma),0,0,1,100,0.6,,0.24773999999999996,80.0,10.0,0.8945584624910802,5050.0
+Target-restricted,Training 90th percentile,PIO (scaled sigma),0,0,1,100,0.6,,0.24773999999999996,80.0,10.0,0.8945584624910802,5050.0
+Target-restricted,Training 90th percentile,Quota random,2,20,30,100,0.10166666666666666,0.02640315202360523,0.1732331666666667,98.56666666666666,9.7,0.8791768625516735,
+Target-restricted,Training 90th percentile,Random,0,0,30,100,0.09833333333333334,0.025063138660994355,0.17355943333333332,97.93333333333334,9.533333333333333,0.8776153247509383,
+Target-restricted,Training 95th percentile,DOM,0,0,1,100,0.74,,0.289175,72.0,7.0,0.8757272341924478,5050.0
+Target-restricted,Training 95th percentile,Flow DOM,1,15,1,100,0.65,,0.278631,100.0,10.0,0.8775484791680934,9395.0
+Target-restricted,Training 95th percentile,Flow DOM,2,20,1,100,0.64,,0.278758,92.0,9.0,0.8769419158276687,7524.0
+Target-restricted,Training 95th percentile,Flow DOM,5,30,1,100,0.7,,0.283408,83.0,8.0,0.8755483816162886,6210.0
+Target-restricted,Training 95th percentile,Flow PIO (scaled sigma),1,15,1,100,0.28,,0.208146,100.0,10.0,0.8995704603459245,5983.0
+Target-restricted,Training 95th percentile,Flow PIO (scaled sigma),2,20,1,100,0.27,,0.20811300000000002,92.0,10.0,0.9014217958214221,5431.0
+Target-restricted,Training 95th percentile,Flow PIO (scaled sigma),5,30,1,100,0.28,,0.21088200000000001,89.0,10.0,0.9005294424167739,5212.0
+Target-restricted,Training 95th percentile,Greedy DOM,1,15,1,100,0.62,,0.277165,100.0,10.0,0.8787555702737405,9678.0
+Target-restricted,Training 95th percentile,Greedy DOM,2,20,1,100,0.63,,0.278225,92.0,9.0,0.8785204735725096,7616.0
+Target-restricted,Training 95th percentile,Greedy DOM,5,30,1,100,0.69,,0.283813,83.0,8.0,0.8759692733083931,6313.0
+Target-restricted,Training 95th percentile,Greedy PIO (scaled sigma),1,15,1,100,0.28,,0.208146,100.0,10.0,0.8995704603459245,5983.0
+Target-restricted,Training 95th percentile,Greedy PIO (scaled sigma),2,20,1,100,0.27,,0.20811300000000002,92.0,10.0,0.9014217958214221,5431.0
+Target-restricted,Training 95th percentile,Greedy PIO (scaled sigma),5,30,1,100,0.28,,0.21088200000000001,89.0,10.0,0.9005294424167739,5212.0
+Target-restricted,Training 95th percentile,PIO (raw sigma),0,0,1,100,0.3,,0.21320699999999998,83.0,10.0,0.9024164137743838,5050.0
+Target-restricted,Training 95th percentile,PIO (scaled sigma),0,0,1,100,0.3,,0.21320699999999998,83.0,10.0,0.9024164137743838,5050.0
+Target-restricted,Training 95th percentile,Quota random,2,20,30,100,0.049666666666666665,0.01670914127951675,0.1732331666666667,98.56666666666666,9.7,0.8791768625516735,
+Target-restricted,Training 95th percentile,Random,0,0,30,100,0.049,0.01953776184548871,0.17355943333333332,97.93333333333334,9.533333333333333,0.8776153247509383,
+Target-restricted,Training cutoff,DOM,0,0,1,100,0.99,,0.289175,72.0,7.0,0.8757272341924478,5050.0
+Target-restricted,Training cutoff,Flow DOM,2,20,1,100,0.99,,0.278758,92.0,9.0,0.8769419158276687,7524.0
+Target-restricted,Training cutoff,Flow PIO (scaled sigma),2,20,1,100,0.98,,0.284331,92.0,9.0,0.8816202990156173,7253.0
+Target-restricted,Training cutoff,Greedy DOM,2,20,1,100,0.99,,0.278225,92.0,9.0,0.8785204735725096,7616.0
+Target-restricted,Training cutoff,Greedy PIO (scaled sigma),2,20,1,100,0.98,,0.283501,92.0,9.0,0.8826671003508924,7318.0
+Target-restricted,Training cutoff,PIO (raw sigma),0,0,1,100,1.0,,0.297126,70.0,9.0,0.8775537490231604,5050.0
+Target-restricted,Training cutoff,PIO (scaled sigma),0,0,1,100,1.0,,0.297126,70.0,9.0,0.8775537490231604,5050.0
+Target-restricted,Training cutoff,Quota random,2,20,30,100,0.3173333333333333,0.03172438780511287,0.1732331666666667,98.56666666666666,9.7,0.8791768625516735,
+Target-restricted,Training cutoff,Random,0,0,30,100,0.30700000000000005,0.03788822035117658,0.17355943333333332,97.93333333333334,9.533333333333333,0.8776153247509383,

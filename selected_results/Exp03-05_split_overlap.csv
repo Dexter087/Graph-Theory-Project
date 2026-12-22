@@ -1,0 +1,7 @@
+split,partition_a,partition_b,shared_scaffolds,shared_smiles,b_molecules_with_shared_scaffold,b_n
+authors_random,train,validation,252,0,404,2000
+authors_random,train,test,937,0,2039,9999
+authors_random,validation,test,270,0,1064,9999
+scaffold_disjoint,train,validation,0,0,0,1977
+scaffold_disjoint,train,test,0,0,0,9786
+scaffold_disjoint,validation,test,0,0,0,9786
