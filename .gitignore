@@ -1,0 +1,37 @@
+# Local data and generated artifacts
+inputs/
+data/
+results/
+rerun_results/
+smoke_results/
+outputs/
+*_outputs/
+*_checkpoints/
+lightning_logs/
+chemprop_models/
+*.zip
+*.tar
+*.gz
+*.csv
+*.parquet
+*.npz
+*.npy
+*.ckpt
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.pdf
+*.pptx
+*.png
+*.log
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db

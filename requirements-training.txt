@@ -1,0 +1,7 @@
+chemprop==2.3.1
+rdkit>=2023.9
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
